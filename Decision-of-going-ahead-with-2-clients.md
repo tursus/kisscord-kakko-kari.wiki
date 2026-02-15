@@ -1,0 +1,2 @@
+1. Separate codebase with different end frameworks will give us more option to play around 
+1. QT for more performant scenario and C# for fast iteration as the developer is already experienced. This would give us an option to go for Mobile app (Android only) as well
